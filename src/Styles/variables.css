@@ -1,0 +1,50 @@
+:root {
+  /* Yüzey ve Arka Plan Renkleri */
+  --bg-page: #f7f5ef;
+  --bg-surface: #fdfcf9;
+  --bg-subtle: #f0ede4;
+  --bg-hover: #eae6dc;
+
+  /* Metin Renkleri (Koyu Antrasit) */
+  --text-primary: #25282a;
+  --text-secondary: #53595e;
+  --text-muted: #767c82;
+
+  /* Ana Vurgu: Adaçayı Yeşili */
+  --sage-600: #496853;
+  --sage-500: #5a7d65;
+  --sage-400: #72957d;
+  --sage-100: #eaf1ec;
+  --sage-200: #cde0d3;
+
+  /* İkincil Vurgu: Kiremit Rengi (Ölçülü Kullanım) */
+  --terracotta-600: #9f4c34;
+  --terracotta-500: #b85d43;
+  --terracotta-100: #f8ece8;
+  --terracotta-200: #e7c5bb;
+
+  /* Nötr / Orta Öncelik Vurgusu */
+  --amber-600: #8c6222;
+  --amber-100: #f7f0df;
+  --amber-200: #e6d5ad;
+
+  /* Kenarlıklar ve Gölgeler */
+  --border-color: #e4dfd4;
+  --border-strong: #d3cdc0;
+  --shadow-sm: 0 1px 2px rgba(37, 40, 42, 0.05);
+  --shadow-md: 0 6px 18px rgba(37, 40, 42, 0.08);
+  --shadow-lg: 0 14px 36px rgba(37, 40, 42, 0.14);
+
+  /* Ölçüler ve Köşe Yuvarlaklıkları */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --sidebar-width: 256px;
+
+  /* Tipografi */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+
+  /* Geçişler */
+  --transition-fast: 150ms ease;
+}
