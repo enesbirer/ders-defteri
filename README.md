@@ -77,8 +77,6 @@ Projeyi yerel ortamda çalıştırmak için **Node.js 18 veya üzeri** gereklidi
    npm run dev
    ```
 
-Vite, terminalde yerel adresi gösterecektir. Bu adresi tarayıcıda açarak uygulamayı kullanabilirsiniz.
-
 ## Diğer Komutlar
 
 Üretim derlemesi oluşturmak için:
@@ -104,7 +102,7 @@ Görevler kullanıcının tarayıcısındaki LocalStorage alanında tutulur. Bu 
 ## Proje Bağlantıları
 
 - **GitHub:** [enesbirer/ders-defteri](https://github.com/enesbirer/ders-defteri)
-- **Canlı Demo:** Netlify yayını tamamlandığında bağlantı eklenecektir.
+- **Canlı Demo:** [https://ders-defteri.netlify.app/](https://ders-defteri.netlify.app/)
 
 ## Proje Envanteri
 
